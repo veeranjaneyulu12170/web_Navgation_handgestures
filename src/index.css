@@ -1,0 +1,8 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght,CRSV@100..500,0&display=swap');
+.bitcount {
+  font-family: "Bitcount Grid Double", sans-serif;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
